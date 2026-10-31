@@ -34,7 +34,6 @@ working on stereo vision super resolution, cryo electron tomography segmentation
 
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sudeesh07&show_icons=true&locale=en&layout=compact" alt="sudeesh07" /></p>
 
 
 
