@@ -1,39 +1,28 @@
-<h1 align="center">Hello 👋, I'm Sudeesh</h1>
-i do ai and ml research. mostly focused on computer vision and robotics.  
 
-- 📫 How to reach me **sudeeshmuthum@gmail.com**
+<h1 align="center">Hi, I'm Sudeesh 👋</h1>
 
+<p align="center">
+  <b>AI & Robotics Researcher | University of Virginia</b>
+</p>
 
-<h3 align="left">Connect with me:</h3>
+<p align="center">
+  Currently working on generalist dexterous manipulation models.
+</p>
+
+<p align="center">
+  <a href="mailto:uyk8dp@virginia.edu">Academic Email</a> ·
+  <a href="mailto:sudeeshmuthum@gmail.com">Personal Email</a> ·
+  <a href="https://linkedin.com/in/sudeesh-m-66b88a202">LinkedIn</a>
+</p>
+
+---
+
+### Languages & Tools
+
 <p align="left">
-<a href="https://linkedin.com/in/sudeesh-m-66b88a202" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sudeesh-m-66b88a202" height="30" width="40" /></a>
-
-<a href="https://www.leetcode.com/sudeesh07" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="sudeesh07" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align = 'left'>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-<img src="https://img.shields.io/badge/Keras-FF0000?style=for-the-badge&logo=keras&logoColor=white" />
-<img src="https://tinyurl.com/2p9ft7xf" />
-<img src="https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/Numpy-777BB4?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" />
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white" />
-<img src="https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-<img src="https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ROS&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
-<img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-
-
-</p>
-
-
-
-
-
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,pytorch,tensorflow,opencv,sklearn,ros,arduino,linux,ubuntu,docker,git&theme=dark&perline=20" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" width="48" height="48" alt="Keras" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gazebo/gazebo-original.svg" width="48" height="48" alt="Gazebo" />
+ </p>
